@@ -13,7 +13,7 @@ with permissions to access to your own private data. To create new tokens, follo
 - Login to your account on [treesnap.org](https://treesnap.org/login)
 - Visit your developer dashboard [treesnap.org/developer](https://treesnap.org/developer)
 - Scroll to the bottom and create new tokens by providing a name and clicking "Generate Tokens"
-- ![Developer Dashboard](images/developer-dashboard.png)
+![Developer Dashboard](https://github.com/user-attachments/assets/e3acde97-8194-4566-b24f-5ba0d50f8a3a)
 - Personal authorization tokens consist of around 1071 characters and have a lifetime of 1 year (see [Refreshing Tokens](#refreshing-tokens) section below).  
 - Click the "show" link to see your new token
 
