@@ -1,12 +1,11 @@
-### Public Web Service API
-If you are looking to create an application to consume the TreeSnap API, follow this documentation.
-- [[Public API Documentation]] 
+### Introduction
 
-### Website management
-- [[Deploy to Live Site]]
-- [[Document management]]
+TreeSnap's web services (aka our public API) provide users with a method to programmatically access collected data.
+With web services, developers can create applications that are able to pull data from the TreeSnap
+database. Since authentication is possible, an application will be able to receive accurate
+location information and private data that users would normally have access to when visiting
+the website.
 
-### Internal API Documentation
-- [[Observations API]]
-- [[Users API]]
-- [[Error Codes]]
+### Index
+- [[Authentication using OAuth Personal Tokens]]
+- [[Observations Web Service]]
